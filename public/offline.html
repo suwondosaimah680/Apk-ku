@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SIP MART POS OFFLINE - Mode Offline</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: system-ui, -apple-system, sans-serif;
+        background-color: #f8fafc;
+        color: #0f172a;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 100vh;
+        padding: 24px;
+        box-sizing: border-box;
+      }
+      .card {
+        max-width: 420px;
+        width: 100%;
+        background: #ffffff;
+        border: 1px solid #e2e8f0;
+        border-radius: 16px;
+        padding: 32px;
+        text-align: center;
+      }
+      .badge {
+        display: inline-block;
+        background: #0f2a56;
+        color: #ffffff;
+        font-weight: 700;
+        font-size: 14px;
+        padding: 8px 14px;
+        border-radius: 10px;
+        margin-bottom: 16px;
+      }
+      h1 {
+        font-size: 20px;
+        margin: 0 0 8px 0;
+      }
+      p {
+        font-size: 14px;
+        line-height: 1.6;
+        color: #475569;
+        margin: 0 0 24px 0;
+      }
+      button {
+        background: #0f2a56;
+        color: #ffffff;
+        border: none;
+        border-radius: 10px;
+        padding: 12px 24px;
+        font-size: 14px;
+        font-weight: 600;
+        cursor: pointer;
+        width: 100%;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <div class="badge">SIP MART POS OFFLINE</div>
+      <h1>Halaman Offline Fallback</h1>
+      <p>
+        Perangkat sedang tidak terhubung ke internet dan halaman yang diminta belum tersimpan di cache.
+        Buka ulang halaman utama aplikasi untuk melanjutkan transaksi offline.
+      </p>
+      <button onclick="window.location.href='/'">Buka Kasir Utama</button>
+    </div>
+  </body>
+</html>

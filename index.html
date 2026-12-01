@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>SIP MART POS OFFLINE</title>
+    <meta name="description" content="Aplikasi kasir Point of Sale (POS) offline lengkap untuk toko kelontong, minimarket, toko sembako, dan usaha retail." />
+    <meta property="og:title" content="SIP MART POS OFFLINE" />
+    <meta property="og:description" content="Aplikasi kasir Point of Sale (POS) offline lengkap untuk toko kelontong, minimarket, toko sembako, dan usaha retail." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#0F2A56" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="SIP MART" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <style>
+      #app-splash {
+        position: fixed;
+        inset: 0;
+        z-index: 9999;
+        background: #0F2A56;
+        color: #FFFFFF;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        font-family: system-ui, -apple-system, sans-serif;
+        transition: opacity 200ms ease;
+      }
+      #app-splash.hidden-splash {
+        opacity: 0;
+        pointer-events: none;
+      }
+    </style>
+  </head>
+  <body class="bg-slate-50 text-slate-900 antialiased">
+    <div id="app-splash" aria-hidden="true">
+      <img src="/icon.svg" alt="SIP MART" width="72" height="72" style="border-radius: 16px; margin-bottom: 16px;" />
+      <div style="font-size: 20px; font-weight: 700; letter-spacing: -0.02em;">SIP MART POS OFFLINE</div>
+      <div style="font-size: 13px; color: #93C5FD; margin-top: 6px;">Memuat database lokal perangkat...</div>
+    </div>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

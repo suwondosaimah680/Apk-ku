@@ -1,0 +1,21 @@
+<!-- Tambahkan izin berikut di dalam <manifest> pada android/app/src/main/AndroidManifest.xml -->
+
+<!-- Bluetooth Legacy (Android 11 / API 30 ke bawah) -->
+<uses-permission
+    android:name="android.permission.BLUETOOTH"
+    android:maxSdkVersion="30" />
+<uses-permission
+    android:name="android.permission.BLUETOOTH_ADMIN"
+    android:maxSdkVersion="30" />
+<uses-permission
+    android:name="android.permission.ACCESS_FINE_LOCATION"
+    android:maxSdkVersion="30" />
+
+<!-- Bluetooth Android 12+ (API 31 ke atas) -->
+<uses-permission
+    android:name="android.permission.BLUETOOTH_SCAN"
+    android:usesPermissionFlags="neverForLocation" />
+<uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+
+<!-- Kamera untuk Scan Barcode -->
+<uses-permission android:name="android.permission.CAMERA" />
